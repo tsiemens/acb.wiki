@@ -5,7 +5,9 @@ For more detailed information, here are a few resources:
 - [www.adjustedcostbase.ca/blog/what-is-the-superficial-loss-rule](https://www.adjustedcostbase.ca/blog/what-is-the-superficial-loss-rule/)
 
 # Caveats/Important Notes for ACB Users
-Calculation of superficial losses in ACB are currently done in full, all of the time.
+**1.** **Be Aware of acquisitions to registered accounts.** If you would otherwise have a superficial loss and an acquisition of the same property in a registered account, the permanent forfeit of the loss is not accounted for by ACB yet. The only workaround is to tweak the sale price to have a capital gain of $0.00.
+
+**2.** Calculation of superficial losses in ACB are currently done in full, all of the time.
 
 There are cases in which partial losses may be claimed, but this is not yet supported. If you want to perform partial superficial losses in your accounting, it may not be possibly to use ACB.
 
