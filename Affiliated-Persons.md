@@ -1,0 +1,19 @@
+In the release following v22.08 (currently unnumbered), support is added for tracking transactions for ["affiliated persons"](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions/what-a-superficial-loss/affiliated-persons.html), which are simply referred to as "affiliates" within the ACB program.
+
+This support is added primarily to enable automatic [[superficial loss calculations|Superficial-Losses]] in interaction with your registered accounts, spouse/common-law partner, owned corporations, etc.
+
+# Specifying An Affiliate
+A new **optional** column is now supported in your transaction CSV files, called *"affiliate"* (case-insensitive). If left blank, or the column is omitted entirely, the transaction will be under the "Default" affiliate, which would typically be your personal holdings outside of any registered account.
+
+To specify a new, taxable affiliate, simply designate a name/moniker and specify this in the affiliate column for the transaction. This is also case insensitive and may contain spaces. This affiliate will carry their own adjusted-cost-base and share balance for their purchased and sold shares.
+
+Adding *"(R)"* (case insensitive) anywhere in the affiliate name will mark this as a "registered" affiliate, and would be used for your RRSP, TFSA, etc. Registered affiliates DO NOT carry an adjusted-cost-base, since it is meaningless for them, and thus do not generate any capital gains when buying or selling shares in these accounts. They do, however, contribute to superficial-loss detection.
+
+## Affiliate naming tips
+Affiliate names are relatively flexible, and follow a few rules:
+- As mentioned above, a blank affiliate will become your "Default" affiliate, as will explicitly specifying "default"
+- Similarly, simply specifying "(R)" is equivalent to a blank name, marked as registered, which becomes "Default (R)".
+- The "(R)" can go anywhere in the affiliate name, as you chose, and may (but need not be) separated with a space from the rest of the name. Placement does not affect the identity of the affiliate. Eg. "My spouse (R)", "My spouse(R)", "(R) My spouse", and ""My (R) spouse" are all equivalent.
+
+# Superficial Loss Caveats
+TODO
