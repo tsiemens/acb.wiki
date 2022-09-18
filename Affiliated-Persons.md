@@ -1,4 +1,4 @@
-In the release following v22.08 (currently unnumbered), support is added for tracking transactions for ["affiliated persons"](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions/what-a-superficial-loss/affiliated-persons.html), which are simply referred to as "affiliates" within the ACB program.
+In the release following v22.08 (currently unnumbered), support is added for tracking transactions for "affiliated persons" ([as defined by the CRA](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions/what-a-superficial-loss/affiliated-persons.html)), which are simply referred to as "affiliates" within the ACB program.
 
 This support is added primarily to enable automatic [[superficial loss calculations|Superficial-Losses]] in interaction with your registered accounts, spouse/common-law partner, owned corporations, etc.
 
@@ -16,4 +16,6 @@ Affiliate names are relatively flexible, and follow a few rules:
 - The "(R)" can go anywhere in the affiliate name, as you chose, and may (but need not be) separated with a space from the rest of the name. Placement does not affect the identity of the affiliate. Eg. "My spouse (R)", "My spouse(R)", "(R) My spouse", and ""My (R) spouse" are all equivalent.
 
 # Superficial Loss Caveats
-TODO
+Due to the complexities of automatically calculating superficial losses and adjustments when involving multiple affiliates, there are some scenarios which require manual SFL entry. Fortunately, both losses and ACB adjustments can be manually specified if such a scenario arises. See the [[superficial losses page|Superficial-Losses]] for more information on specifying/overriding these.
+
+The program will warn you of detected superficial losses regardless of if the automatic adjustment is supported, so you can feel more assured that you haven't missed one.
