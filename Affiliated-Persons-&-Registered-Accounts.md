@@ -7,7 +7,9 @@ A new **optional** column is now supported in your transaction CSV files, called
 
 To specify a new, taxable affiliate, simply designate a name/moniker and specify this in the affiliate column for the transaction. This is also case insensitive and may contain spaces. This affiliate will carry their own adjusted-cost-base and share balance for their purchased and sold shares.
 
-Adding *"(R)"* (case insensitive) anywhere in the affiliate name will mark this as a "registered" affiliate, and would be used for your RRSP, TFSA, etc. Registered affiliates DO NOT carry an adjusted-cost-base, since it is meaningless for them, and thus do not generate any capital gains when buying or selling shares in these accounts. They do, however, contribute to superficial-loss detection.
+Adding *"(R)"* (case insensitive) anywhere in the affiliate name will mark this as a "registered" affiliate, and would be used for your RRSP, TFSA, etc. Registered affiliates DO NOT carry an adjusted-cost-base, since you do not experience capital gains or losses when buying or selling inside of these accounts. It is therefore meaningless for them. They do, however, contribute to superficial-loss detection in other affiliates.
+
+It is suggested that you have a single "(R)" affiliate for all of your personal registered accounts. This will make it much more likely that the automatic superficial loss calculations can do their work for you. There should not be a need to separate based on the kind of account, barring some new kind of account made available in the future which does not fall into the same tax-sheltering scheme.
 
 ## Affiliate naming tips
 Affiliate names are relatively flexible, and follow a few rules:
