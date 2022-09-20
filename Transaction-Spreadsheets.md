@@ -20,6 +20,12 @@ CADSTOCKB,2017-01-04,2017-01-06,Buy,5,50,,,2,
 USDSTOCKA,2017-01-30,2017-02-01,Sell,5,1.4,USD,1.2,,
 CADSTOCKB,2017-01-06,2017-01-08,Sell,1,60,,,,
 ```
+### Optional Columns
+* `affiliate` - Specify a transaction to apply to a different affiliated person or registered accounts.
+* `commission currency` - Specify a different currency for commissions than the trade currency.
+* `commission exchange rate` - Specify a different currency for commissions
+* `superficial loss` - Used to manually specify or override superficial losses.
+
 ### Historical Format Changes
 #### v0.22.08
 Versions prior to 0.22.08 accepted only a single `date` column. This has since been changed to require both the trade and settlement dates, since they carry their own significance when computing your capital gains for the purposes of your tax return.
@@ -28,7 +34,7 @@ Versions prior to 0.22.08 accepted only a single `date` column. This has since b
 Dates MUST be formatted as YYYY-MM-DD
 
 ### Action
-Must be either "Buy", "Sell", or "RoC" (return of capital).
+Must be either "Buy", "Sell", "RoC" (return of capital), or "SfLA" (superficial loss adjustment).
 
 ### Currency
 This is the currency in which ALL values for this transaction are specified (both amount/share and commission).
