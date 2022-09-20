@@ -1,4 +1,4 @@
-In the release following v22.08 (currently unnumbered), support is added for tracking transactions for "affiliated persons" ([as defined by the CRA](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions/what-a-superficial-loss/affiliated-persons.html)), which are simply referred to as "affiliates" within the ACB program.
+In the release following v0.22.08 (currently unnumbered), support is added for tracking transactions for "affiliated persons" ([as defined by the CRA](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions/what-a-superficial-loss/affiliated-persons.html)), which are simply referred to as "affiliates" within the ACB program.
 
 This support is added primarily to enable automatic [[superficial loss calculations|Superficial-Losses]] in interaction with your registered accounts, spouse/common-law partner, owned corporations, etc.
 
