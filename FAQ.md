@@ -18,6 +18,10 @@ Create a spreadsheet entry with a single buy transaction with the share balance 
 
 It is highly recommended to cross-check that your summary and original transaction history produce the same final result once you know all transactions 30 days after the summary period.
 
+## Q: Should I track transactions in my registered accounts (TFSA, RRSP, etc)?
+A: If you hold or trade the same or identical properties in both your registered and non-registered accounts, or have moved shares between
+registered and non-registered, it may be a good idea to track your registered transactions to avoid surprise superficial loss denials. For details see the [Affiliated Persons & Registered Accounts](https://github.com/tsiemens/acb/wiki/Affiliated-Persons-&-Registered-Accounts) page.
+
 ## Q: When should I use the "Initial Security Values" option instead of a summary spreadsheet entry?
 A: Generally only if you have not had any buy or sell transactions for a security for more than 30 days.
 
