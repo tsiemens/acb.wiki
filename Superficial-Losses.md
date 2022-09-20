@@ -1,7 +1,8 @@
-In general, superficial losses occur when selling at a loss within 30 days of a purchase of the same stock, unless you do not hold any of that share at the end of the period.
+In general, superficial losses occur when selling at a loss within 30 days of a purchase of the same stock or an identical property, unless you do not hold any of that share at the end of the period.
 
 For more detailed information, here are a few resources:
 - [Income Tax Act](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html)
+- [Identical Properties](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/shares-funds-other-units/identical-properties.html)
 - [www.adjustedcostbase.ca/blog/what-is-the-superficial-loss-rule](https://www.adjustedcostbase.ca/blog/what-is-the-superficial-loss-rule/)
 
 Depending on how many shares you buy, or how many you have remaining, you may also only suffer a "partial" superficial loss, which is also automatically determined, and shown as a fraction of your sold shares.
@@ -32,3 +33,9 @@ Note that the currency for SfLA entries are **always** in CAD
 For the sake of sanity/safety, the acb program will verify that this value is equal to the actual calculated superficial loss, and emit an error if they do not match. This is useful in scenarios where you are not making changes to the superficial loss, but need to make specific ACB adjustments with that deferred loss.
 
 If you need to disable the check, such as when the detected superficial loss value is not correct for whatever reason, you can terminate your superficial loss value in the Sell transaction with an exclamation mark. eg. `"-123.45!"`.
+
+# Caveats / Things To Watch Out For
+## Identical Properties
+As mentioned above, disposition of an "identical property", such as ETFs tracking the exact same index, or an ETF which only owns a single other fund or stock, can cause superficial losses in one property when repurchasing in the other.
+
+The acb program cannot detect these currently, so it is up to you to manually add your superficial losses and ACB adjustments into your transactions. This is not possible (at least not nicely) in versions v0.22.08 and earlier.
