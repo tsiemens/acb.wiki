@@ -92,7 +92,7 @@ Like I.1, but (1) only includes the total balances of parties performing buys wi
 - In scenario E, this has the same result as I.1
 
 # Manually Specifying Superficial Losses
-As of the release following v0.22.08 (version number TBD), you can manually specify/override superficial losses and ACB adjustments. This may be required in some scenarios involving multiple affiliates, or you may encounter scenarios where your tax advisor suggests some less-obvious adjustments.
+As v0.22.09, you can manually specify/override superficial losses and ACB adjustments. This may be required in some scenarios involving multiple affiliates, or you may encounter scenarios where your tax advisor suggests some less-obvious adjustments.
 
 To do this, your transaction CSV file will need an additional column titled `"superficial loss"`. For your losing Sell transaction, add a **negative** loss value in this column **in CAD**. This value will be subtracted from your capital gain (loss). If you add this value, the acb program will then skip automatic generation of an adjusted-cost basis adjustment for this superficial loss, and rely on you to specify this yourself.
 
