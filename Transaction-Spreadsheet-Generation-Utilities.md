@@ -5,6 +5,8 @@ This repository provides a few tools that can help generate your spreadsheets mo
 ## tx-export-convert
 This tool is designed to do the fairly simple conversion between your institution's transaction export spreadsheet/format to the ACB CSV format.
 
+It can also track your foreign currency exchanges (USD only currently. Each cent is counted as one share).
+
 ### Currently supported platforms:
 - Questrade
 
