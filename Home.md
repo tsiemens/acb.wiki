@@ -16,4 +16,4 @@ ACB can now be run from your browser! Everything is kept completely local (your 
 It's available [here](https://acb.ts0.ca).
 
 ## Run From The Command Line
-ACB can also be built and run on your command line, provided you have the GO (golang) toolchain. More details on installation are on the [README](https://github.com/tsiemens/acb/blob/master/README.md).
+ACB can also be built and run on your command line, provided you have the Rust (cargo) toolchain. More details on installation are on the [README](https://github.com/tsiemens/acb/blob/master/README.md).
