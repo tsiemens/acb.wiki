@@ -25,6 +25,7 @@ CADSTOCKB,2017-01-06,2017-01-08,Sell,1,60,,,,
 * `commission currency` - Specify a different currency for commissions than the trade currency.
 * `commission exchange rate` - Specify a different currency for commissions
 * `superficial loss` - Used to manually specify or override superficial losses.
+* `split ratio` - Used to specify a stock split ratio, in the format `<after>-for-<before>`. eg. `2-for-1`.
 
 ### Historical Format Changes
 #### v0.22.08
@@ -34,7 +35,7 @@ Versions prior to 0.22.08 accepted only a single `date` column. This has since b
 Dates MUST be formatted as YYYY-MM-DD
 
 ### Action
-Must be either "Buy", "Sell", "RoC" (return of capital), or "SfLA" (superficial loss adjustment).
+Must be either "Buy", "Sell", "RoC" (return of capital), "SfLA" (superficial loss adjustment), or "Split".
 
 ### Currency
 This is the currency in which ALL values for this transaction are specified (both amount/share and commission).
