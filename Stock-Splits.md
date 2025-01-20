@@ -25,7 +25,9 @@ A quirk of reverse splits is that we need to think about the remainder of shares
 In `acb`, this is not done automatically. However, if you forget and have an odd lot, it will read out an error. Simply add in a sale of your odd lot *before* your split transaction line. If your broker decided to charge you a fee for this, don't forget to include that.
 
 ## Multiple 'Affiliates' (Registered Accounts, Spouses, etc)
-`acb` does not currently support/automate universal splits. If you hold a stock being split under a registered account, or is owned by your spouse, or a combination, you will need to add a split line to your CSV file for each affiliate currently holding that stock, with the `affiliate` column specified, as you typically would.
+As of [v0.25.01.1](https://github.com/tsiemens/acb/releases/tag/v0.25.01.1), `acb` will by default apply a split to all stock-holding affiliates, as one would generally expect. If an affiliate is specified ("Default", "(R)", etc...), it will only apply to the shares held by that affiliate.
+
+If you have an older CSV file where you specified a split entry per affiliate, and left the affiliate column empty for your "default" affiliate, the program will detect this and it will result in an error to avoid double-splitting by accident.
 
 ## Fractional shares
 If you encounter a case where you have a stock which trades in fractional shares, and then goes through a reverse split,
