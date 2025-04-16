@@ -11,6 +11,7 @@ Each CSV should have a header and one row per transaction. The transactions can 
 |CADSTOCKB|2017-01-04|2017-01-06|Buy|5|50|||2||                                                 
 |USDSTOCKA|2017-01-30|2017-02-01|Sell|5|1.4|USD|1.2|||                                          
 |CADSTOCKB|2017-01-06|2017-01-08|Sell|1|60|||||
+|CADSTOCKB|2017-01-07|2017-01-09|RoC||1.5||||
 
 The format will look like so if opened in a plain text editor:
 ```
@@ -19,6 +20,7 @@ USDSTOCKA,2016-01-05,2016-01-07,Buy,20,1.5,USD,,1,First buy!
 CADSTOCKB,2017-01-04,2017-01-06,Buy,5,50,,,2,
 USDSTOCKA,2017-01-30,2017-02-01,Sell,5,1.4,USD,1.2,,
 CADSTOCKB,2017-01-06,2017-01-08,Sell,1,60,,,,
+CADSTOCKB,2017-01-07,2017-01-09,RoC,,1.5,,,,
 ```
 ### Optional Columns
 * `affiliate` - Specify a transaction to apply to a different affiliated person or registered accounts.
@@ -36,6 +38,10 @@ Dates MUST be formatted as YYYY-MM-DD
 
 ### Action
 Must be either "Buy", "Sell", "RoC" (return of capital), "SfLA" (superficial loss adjustment), or "Split".
+
+#### Notes On Particular Actions
+- RoC (return of capital)
+  - Must not specify the number of shares, because it applies to all currently held shares.
 
 ### Currency
 This is the currency in which ALL values for this transaction are specified (both amount/share and commission).
