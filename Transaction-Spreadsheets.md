@@ -28,6 +28,7 @@ CADSTOCKB,2017-01-07,2017-01-09,RoC,,1.5,,,,
 * `commission exchange rate` - Specify a different currency for commissions
 * `superficial loss` - Used to manually specify or override superficial losses.
 * `split ratio` - Used to specify a stock split ratio, in the format `<after>-for-<before>`. eg. `2-for-1`.
+* `total amount` - Specify the amount as a total instead of an amount/share. Do NOT specify both for the same transaction.
 
 ### Historical Format Changes
 #### v0.22.08
