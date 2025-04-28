@@ -34,14 +34,21 @@ CADSTOCKB,2017-01-07,2017-01-09,RoC,,1.5,,,,
 Versions prior to 0.22.08 accepted only a single `date` column. This has since been changed to require both the trade and settlement dates, since they carry their own significance when computing your capital gains for the purposes of your tax return.
 
 ### Date
-Dates MUST be formatted as YYYY-MM-DD
+Dates MUST be formatted as `YYYY-MM-DD`
 
-### Action
-Must be either "Buy", "Sell", "RoC" (return of capital), "SfLA" (superficial loss adjustment), or "Split".
+### Actions
+- `"Buy"`
+- `"Sell"`
+- `"RoC"` (return of capital)
+- `"RiCGDist"` (reinvested capital gain distribution)
+- `"RiDiv"` (reinvested dividend)
+- `"CGDiv"` (capital gain dividend)
+- `"SfLA"` (superficial loss adjustment)
+- `"Split"`
 
 #### Notes On Particular Actions
-- RoC (return of capital)
-  - Must not specify the number of shares, because it applies to all currently held shares.
+- All [[Non‐Cash Distributions]] (RoC, RiCGDist, RiDiv, CGDiv)
+  - Must **not** specify the number of shares, because it applies to all currently held shares.
 
 ### Currency
 This is the currency in which ALL values for this transaction are specified (both amount/share and commission).
