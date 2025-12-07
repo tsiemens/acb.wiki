@@ -8,7 +8,6 @@ This is primarily designed for Canadians filing tax returns, who have stocks, RS
 - By default applies the superficial loss rule to capital losses, when appropriate
 - Can accept multiple csv files (eg. one of each year of transactions, or however they are organized)
 - Can do computations for multiple securities/symbols in a single execution
-- Can apply an "initial" value for each symbol (eg. apply last year's used ACB/stock quanity)
 
 ## Web App
 ACB can now be run from your browser! Everything is kept completely local (your transactions and portfolio data is never uploaded anywhere)!
