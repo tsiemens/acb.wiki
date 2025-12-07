@@ -21,8 +21,3 @@ It is highly recommended to cross-check that your summary and original transacti
 ## Q: Should I track transactions in my registered accounts (TFSA, RRSP, etc)?
 A: If you hold or trade the same or identical properties in both your registered and non-registered accounts, or have moved shares between
 registered and non-registered, it may be a good idea to track your registered transactions to avoid surprise superficial loss denials. For details see the [Affiliated Persons & Registered Accounts](https://github.com/tsiemens/acb/wiki/Affiliated-Persons-&-Registered-Accounts) page.
-
-## Q: When should I use the "Initial Security Values" option instead of a summary spreadsheet entry?
-A: Generally only if you have not had any buy or sell transactions for a security for more than 30 days.
-
-In practice, especially for ease of record keeping, it is generally easier to save a summary spreadsheet entry, instead of using the Initial Security Values.
