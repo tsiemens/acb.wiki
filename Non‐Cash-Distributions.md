@@ -2,8 +2,12 @@ Non-cash distributions are distributions, typically from ETFs, which are not iss
 
 Generally speaking, you will find Return of Capital on your `T3 Summary of Investment Income and Expense` issued by your broker. This may also have other distributions (which are actually favourable to your ACB, and could cancel out the RoC), but might not, and you may need to refer to the distributions info sheet for that year from your ETF provider.
 
+# Entry Specification
+Add a transaction entry in your CSV with one of the action names below, in addition to the symbol name, dates, and either an `amount/share` or `total amount` (always positive values) in your CSV. Do not provide the number of shares here, as it is automatically grabbed.
+
+**Note:** Because distributions are generally universal events, you should not need to specify the `affiliate`. Specifying using `amount/share` will apply it universally to all your (non-registered) affiliates. Providing the distribution with `total amount` will apply *ONLY* to the 'Default' affiliate. *If you specify an affiliate*, the distribution will honour it, regardless of how you specified the amount.
+
 # Supported Distribution Types
-All distributions are currently specified by simply providing a `total amount` or `amount/share` (always positive values) in your CSV. Do not provide the number of shares here, as it is automatically grabbed.
 
 ## Return of Capital
 Return of Capital will **decrease** your ACB, which results in a higher capital gain when you sell. As a result, the CRA will be more interested in these. Conveniently, they usually end up on your T3, so you're less likely to miss them. However, they sometimes come coupled with other reinvested distributions which can partially or entirely cancel them out.
