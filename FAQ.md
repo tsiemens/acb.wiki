@@ -1,7 +1,7 @@
 ## Q: How do I format my transaction files?
 A: Check out the page on the [[transactions file format|Transaction Spreadsheets]].
 
-## Q: When should I summarize old transactions?
+## Q: _When_ should I summarize old transactions?
 
 A: At least 30 days after you the last transaction to summarize.
 
@@ -9,7 +9,7 @@ At some point you will likely want to compact old transaction data, particularly
 
 However, while you should keep your transaction history (as well as outputs from ACB you've used to formulate previous tax returns), you can always summarise these before the 6 year period to reduce clutter in the ACB output. I strongly recommend not summarising until at least 30 days after the last transaction you want to summarise, so that transactions following the summary are properly counted as superficial losses, if applicable.
 
-## Q: How should I summarise old transactions?
+## Q: _How_ should I summarise old transactions?
 A: A good way is to save a summary of your old transactions as a single Buy transaction, with a memo describing it as a summary.
 
 Run ACB on your previous transaction history, and **INCLUDE** any transactions made in the period at least 30 days after the summary period. This is important, because these can change whether sales near the end of your summary period are counted as superficial losses or not, and it can affect the starting ACB after the summary period. Do **NOT** use the last sell date, because it may cause other sales after to be treated as superficial losses, when they should not be.
