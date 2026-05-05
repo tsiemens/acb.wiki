@@ -12,7 +12,7 @@ This is primarily designed for Canadians filing tax returns, who have stocks, RS
 ## Web App
 ACB can now be run from your browser! Everything is kept completely local (your transactions and portfolio data is never uploaded anywhere)!
 
-It's available [here](https://acb.ts0.ca).
+It's available [here](https://acb.trevors.dev).
 
 ## Run From The Command Line
 ACB can also be built and run on your command line, provided you have the Rust (cargo) toolchain. More details on installation are on the [README](https://github.com/tsiemens/acb/blob/master/README.md).
