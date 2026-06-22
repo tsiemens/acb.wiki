@@ -17,6 +17,13 @@ Affiliate names are relatively flexible, and follow a few rules:
 - Similarly, simply specifying "(R)" is equivalent to a blank name, marked as registered, which becomes "Default (R)".
 - The "(R)" can go anywhere in the affiliate name, as you chose, and may (but need not be) separated with a space from the rest of the name. Placement does not affect the identity of the affiliate. Eg. "My spouse (R)", "My spouse(R)", "(R) My spouse", and ""My (R) spouse" are all equivalent.
 
+# Cost Pool Tags (Isolated ACB / ITA 7(1.31))
+An affiliate name may also carry a "cost pool" marker, written as a bracketed suffix like `Default [7(1.31) - RSU 123456 2017-02-01]`. Like the `(R)` marker, it can appear anywhere in the name.
+
+A cost pool shares its base name with the ordinary affiliate it belongs to (so it's grouped under that affiliate in filters and output), but it carries its **own isolated adjusted-cost-base**, separate from the rest of that affiliate's lots. This is used to keep an employee-benefit sale (RSU/ESO/ESPP) from being ACB-averaged with your other holdings, per ITA subsection 7(1.31). Superficial-loss detection still spans the cost pool together with all other affiliates of the security.
+
+See [[Isolated Benefit Sale ACB (7(1.31))|Isolated-Benefit-Sale-ACB-7(1.31)]] for full details.
+
 # Superficial Loss Caveats
 Due to the complexities of automatically calculating superficial losses and adjustments when involving multiple affiliates, there are some scenarios which require manual SFL entry. Fortunately, both losses and ACB adjustments can be manually specified if such a scenario arises. See the [[superficial losses page|Superficial-Losses]] for more information on specifying/overriding these.
 

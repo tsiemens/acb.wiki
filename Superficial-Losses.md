@@ -13,6 +13,8 @@ Some information on partial claims can be found here:
 # Superficial Losses and Multiple Affiliates/Registered Accounts
 Purchases of the same security by other affiliated persons or in your registered accounts can produce superficial losses. If all re-purchased shares are in a registered account, then the loss of the sold shares is permanently forfeited.
 
+> **Note:** "Cost pool" affiliates used for [[isolated benefit sales (ITA 7(1.31))|Isolated-Benefit-Sale-ACB-7(1.31)]] participate in superficial-loss detection too. Even though such a pool has its own isolated ACB, the loss rule still spans **all** affiliates and cost pools of a security, so an isolated benefit sale at a loss can still be (and is detected as) superficial. See that page for the one case — a fully sold-out benefit pool — where the denied loss is **not** auto-rolled into your main ACB and may need a manual adjustment.
+
 In "basic" cases where all repurchased shares within the superficial loss period (30 days before and after the sale) are by a single affiliate (all shares were purchased by your unregistered accounts OR your registered accounts OR some other affiliated person), the acb program will automatically generate an ACB adjustment, increasing your cost basis and deferring or forfeiting the loss.
 
 ## Re-purchases in Multiple Affiliates - (Somewhat) Ambiguous Superficial Loss Scenarios
